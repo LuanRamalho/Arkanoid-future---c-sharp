@@ -1,0 +1,14 @@
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Arkanoid Future\bin\Debug\net10.0-windows\Arkanoid Future.exe
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Arkanoid Future\bin\Debug\net10.0-windows\Arkanoid Future.deps.json
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Arkanoid Future\bin\Debug\net10.0-windows\Arkanoid Future.runtimeconfig.json
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Arkanoid Future\bin\Debug\net10.0-windows\Arkanoid Future.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Arkanoid Future\bin\Debug\net10.0-windows\Arkanoid Future.pdb
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Arkanoid Future\obj\Debug\net10.0-windows\Arkanoid Future.GeneratedMSBuildEditorConfig.editorconfig
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Arkanoid Future\obj\Debug\net10.0-windows\Arkanoid Future.AssemblyInfoInputs.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Arkanoid Future\obj\Debug\net10.0-windows\Arkanoid Future.AssemblyInfo.cs
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Arkanoid Future\obj\Debug\net10.0-windows\Arkanoid Future.csproj.CoreCompileInputs.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Arkanoid Future\obj\Debug\net10.0-windows\Arkanoid Future.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Arkanoid Future\obj\Debug\net10.0-windows\refint\Arkanoid Future.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Arkanoid Future\obj\Debug\net10.0-windows\Arkanoid Future.pdb
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Arkanoid Future\obj\Debug\net10.0-windows\Arkanoid Future.genruntimeconfig.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Arkanoid Future\obj\Debug\net10.0-windows\ref\Arkanoid Future.dll
